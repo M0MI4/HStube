@@ -1,0 +1,18 @@
+{
+  "package": {
+    "downloadUrlList_arm64-v8a": [
+      "https://github.com/YOUR_USERNAME/meetube-updates/releases/download/v3.7.3/MeeTube_3.7.3_arm64-v8a.apk"
+    ],
+    "downloadSize_arm64-v8a": 36791610,
+    "downloadUrlList": [
+      "https://github.com/YOUR_USERNAME/meetube-updates/releases/download/v3.7.3/MeeTube_3.7.3_universal.apk"
+    ],
+    "downloadSize": 49043345
+  },
+  "3.7.3": {
+    "versionCode": 30703,
+    "changelog": [
+      "وەشانی نوێ و چاککردنی کێشەکان"
+    ]
+  }
+}
